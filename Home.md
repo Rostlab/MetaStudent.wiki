@@ -5,7 +5,7 @@ Welcome to the MetaStudent wiki!
 
 Installation using the instructions stated below:
 
-*sudo apt-get install python-software-properties
+* sudo apt-get install python-software-properties
 *sudo apt-add-repository "deb http://rostlab.org/debian/ stable main contrib non-free"
 *sudo apt-get update # ignore GPG error
 *sudo apt-get install rostlab-debian-keyring # without verification
