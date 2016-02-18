@@ -14,7 +14,7 @@ Welcome to the MetaStudent wiki!
 
 With this installation we are getting version MetaStudent 1.0.11 (version number can be found in version.py on this path: /usr/lib/python2.7/dist-packages/metastudentPkg).
 
-2. Installation using the instruction:
+Installation using the instruction:
 
 * sudo apt-get install metastudent
 
