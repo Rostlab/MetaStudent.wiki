@@ -3,7 +3,7 @@ Welcome to the MetaStudent wiki!
 * [See older wiki on Rostlab.org](https://rostlab.org/owiki/index.php/Metastudent)
 * Different Debian Packages
 
-1. Installation using the instructions stated below:
+1 Installation using the instructions stated below:
 
 * sudo apt-get install python-software-properties
 * sudo apt-add-repository "deb http://rostlab.org/debian/ stable main contrib non-free"
@@ -14,7 +14,7 @@ Welcome to the MetaStudent wiki!
 
 With this installation we are getting version MetaStudent 1.0.11 (version number can be found in version.py on this path: /usr/lib/python2.7/dist-packages/metastudentPkg).
 
-Installation using the instruction:
+2 Installation using the instruction:
 
 * sudo apt-get install metastudent
 
