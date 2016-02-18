@@ -12,12 +12,16 @@ Welcome to the MetaStudent wiki!
 * sudo apt-get update
 * sudo apt-get install metastudent
 
-With this installation we are getting version MetaStudent 1.0.11 (version number can be found in version.py on this path: /usr/lib/python2.7/dist-packages/metastudentPkg).
+With this installation we are not getting a MetaStudent version number ( in any other case version number can be found in version.py on this path: /usr/lib/python2.7/dist-packages/metastudentPkg).
+
+Regarding data in MetaStudents, there are two data sets metastudent-data and metastuent-data-2. In the installation described above, metastudent-data-3 is required, which doesn't exist.
 
 2 Installation using the instruction:
 
 * sudo apt-get install metastudent
 
-With this installation we are getting version Metastudent 2.0.1.
+With this installation we are getting version MetaStudent 1.0.11 (version number can be found in version.py on this path: /usr/lib/python2.7/dist-packages/metastudentPkg).
 
+Also regarding data MetaStudents, there are two data sets metastudent-data and metastuent-data-2.
 
+3 Installation using GitHub
